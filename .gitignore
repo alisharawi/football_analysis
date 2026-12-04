@@ -1,0 +1,12 @@
+models/
+input_videos/
+output_videos/
+stubs/
+runs/
+*.pt
+*.part
+*.mp4
+*.avi
+*.pkl
+__pycache__/
+training/football-players-detection-1
